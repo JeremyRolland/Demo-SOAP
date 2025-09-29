@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<bindings xmlns="http://java.sun.com/xml/ns/jaxb" if-exists="true" version="2.1">
+      
+    <!--
+
+Ce fichier a été généré par Eclipse Implementation of JAXB, v2.3.7 
+Voir https://eclipse-ee4j.github.io/jaxb-ri 
+Toute modification apportée à ce fichier sera perdue lors de la recompilation du schéma source. 
+Généré le : 2025.09.26 à 09:35:38 AM CEST 
+
+  -->
+      
+    <bindings xmlns:tns="http://spring.io/guides/gs-producing-web-service" if-exists="true" scd="x-schema::tns">
+            
+        <schemaBindings map="false">
+                  
+            <package name="com.example.demo.wsdl"/>
+                
+        </schemaBindings>
+            
+        <bindings if-exists="true" scd="tns:getCountryRequest">
+                  
+            <class ref="com.example.demo.wsdl.GetCountryRequest"/>
+                
+        </bindings>
+            
+        <bindings if-exists="true" scd="tns:getCountryResponse">
+                  
+            <class ref="com.example.demo.wsdl.GetCountryResponse"/>
+                
+        </bindings>
+            
+        <bindings if-exists="true" scd="~tns:country">
+                  
+            <class ref="com.example.demo.wsdl.Country"/>
+                
+        </bindings>
+            
+        <bindings if-exists="true" scd="~tns:currency">
+                  
+            <typesafeEnumClass ref="com.example.demo.wsdl.Currency"/>
+                
+        </bindings>
+          
+    </bindings>
+      
+    <bindings xmlns:tns="http://asgs.atos.net/vas/importer/data/manual" if-exists="true" scd="x-schema::tns">
+            
+        <schemaBindings map="false">
+                  
+            <package name="com.example.demo.wsdl"/>
+                
+        </schemaBindings>
+            
+        <bindings if-exists="true" scd="~tns:importManualDataReq">
+                  
+            <class ref="com.example.demo.wsdl.ImportManualDataReq"/>
+                
+        </bindings>
+            
+        <bindings if-exists="true" scd="~tns:ManualDataException">
+                  
+            <class ref="com.example.demo.wsdl.ManualDataException"/>
+                
+        </bindings>
+            
+        <bindings if-exists="true" scd="~tns:importManualDataReqResponse">
+                  
+            <class ref="com.example.demo.wsdl.ImportManualDataReqResponse"/>
+                
+        </bindings>
+          
+    </bindings>
+      
+    <bindings xmlns:tns="http://www.atosorigin.com/agreg/amm/types/data/manual" if-exists="true" scd="x-schema::tns">
+            
+        <schemaBindings map="false">
+                  
+            <package name="com.example.demo.wsdl"/>
+                
+        </schemaBindings>
+            
+        <bindings if-exists="true" scd="~tns:manualDataType">
+                  
+            <class ref="com.example.demo.wsdl.ManualDataType"/>
+                
+        </bindings>
+            
+        <bindings if-exists="true" scd="~tns:dataValueType">
+                  
+            <class ref="com.example.demo.wsdl.DataValueType"/>
+                
+        </bindings>
+          
+    </bindings>
+      
+    <bindings xmlns:tns="http://www.agreg.atosorigin.com/amm/trc/ws/updatealert" if-exists="true" scd="x-schema::tns">
+            
+        <schemaBindings map="false">
+                  
+            <package name="com.example.demo.wsdl"/>
+                
+        </schemaBindings>
+            
+        <bindings if-exists="true" scd="~tns:UpdateAlertDetailsResponse">
+                  
+            <class ref="com.example.demo.wsdl.UpdateAlertDetailsResponse"/>
+                
+        </bindings>
+            
+        <bindings if-exists="true" scd="~tns:UpdateAlertException">
+                  
+            <class ref="com.example.demo.wsdl.UpdateAlertException"/>
+                
+        </bindings>
+            
+        <bindings if-exists="true" scd="~tns:UpdateAlertDetails">
+                  
+            <class ref="com.example.demo.wsdl.UpdateAlertDetails"/>
+                
+        </bindings>
+          
+    </bindings>
+      
+    <bindings xmlns:tns="http://www.agreg.atosorigin.com/amm/trc/types/updatealert" if-exists="true" scd="x-schema::tns">
+            
+        <schemaBindings map="false">
+                  
+            <package name="com.example.demo.wsdl"/>
+                
+        </schemaBindings>
+            
+        <bindings if-exists="true" scd="~tns:UpdateAlertRequest">
+                  
+            <class ref="com.example.demo.wsdl.UpdateAlertRequest"/>
+                
+        </bindings>
+          
+    </bindings>
+    
+</bindings>

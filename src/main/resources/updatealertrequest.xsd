@@ -1,0 +1,21 @@
+<!--  Published by JAX-WS RI (http://jax-ws.java.net). RI's version is JAX-WS RI 2.3.0-wls122140-b230824.1031 -->
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+            xmlns:tns="http://www.agreg.atosorigin.com/amm/trc/types/updatealert"
+            targetNamespace="http://www.agreg.atosorigin.com/amm/trc/types/updatealert"
+            elementFormDefault="qualified">
+
+    <xsd:complexType name="UpdateAlertRequest">
+        <xsd:sequence>
+            <xsd:element name="alertId" type="xsd:nonNegativeInteger" minOccurs="1" maxOccurs="1"/>
+            <xsd:element name="eventOccuringTime" type="xsd:dateTime" minOccurs="1" maxOccurs="1"/>
+            <xsd:element name="newAlertStatus" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+            <xsd:element name="newAlertSeverity" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+            <xsd:element name="supervisor" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+            <xsd:element name="note" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <!-- Correction : référence qualifiée avec tns -->
+    <xsd:element name="updateAlertRequest" type="tns:UpdateAlertRequest"/>
+
+</xsd:schema>
